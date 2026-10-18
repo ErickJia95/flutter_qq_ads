@@ -81,6 +81,31 @@ cd ios
 pod install --repo-update
 ```
 
+如果 Xcode 归档时提示缺少 `GDTMobSDK.framework` 的 dSYM，请将下面的脚本加入宿主工程 `Podfile` 的 `post_install` 块（将 `Runner` 替换为实际的 App target 名称）：
+
+```ruby
+installer.aggregate_targets.each do |aggregate_target|
+  aggregate_target.user_project.native_targets.each do |target|
+    next unless target.name == 'Runner'
+    next if target.shell_script_build_phases.any? { |phase| phase.name == 'Copy GDTMobSDK dSYM' }
+
+    phase = target.new_shell_script_build_phase('Copy GDTMobSDK dSYM')
+    phase.shell_script = <<-SCRIPT
+if [ "${PLATFORM_NAME:-}" = "iphoneos" ] && [ -n "${DWARF_DSYM_FOLDER_PATH:-}" ]; then
+  source_dsym="${PODS_ROOT}/GDTMobSDK/GDTFramework/GDTMobSDK.xcframework/ios-arm64/dSYMs/GDTMobSDK.framework.dSYM"
+  if [ -d "$source_dsym" ]; then
+    mkdir -p "$DWARF_DSYM_FOLDER_PATH"
+    rsync --delete -a "$source_dsym" "$DWARF_DSYM_FOLDER_PATH/"
+  fi
+fi
+SCRIPT
+  end
+  aggregate_target.user_project.save
+end
+```
+
+该脚本只在真机归档时复制 SDK 自带且 UUID 匹配的 dSYM。仓库的 `example/ios/Podfile` 已包含此配置。
+
 ## 快速开始
 
 ```dart

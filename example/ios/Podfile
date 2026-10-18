@@ -35,4 +35,28 @@ post_install do |installer|
   installer.pods_project.targets.each do |target|
     flutter_additional_ios_build_settings(target)
   end
+
+  # GDTMobSDK's XCFramework includes the device dSYM but omits
+  # DebugSymbolsPath from its metadata, so CocoaPods does not copy it into
+  # archives. Add the matching dSYM explicitly for device/archive builds.
+  installer.aggregate_targets.each do |aggregate_target|
+    user_project = aggregate_target.user_project
+    user_project.native_targets.each do |target|
+      next unless target.name == 'Runner'
+      next if target.shell_script_build_phases.any? { |phase| phase.name == 'Copy GDTMobSDK dSYM' }
+
+      phase = target.new_shell_script_build_phase('Copy GDTMobSDK dSYM')
+      phase.shell_script = <<-SCRIPT
+if [ "${PLATFORM_NAME:-}" = "iphoneos" ] && [ -n "${DWARF_DSYM_FOLDER_PATH:-}" ]; then
+  source_dsym="${PODS_ROOT}/GDTMobSDK/GDTFramework/GDTMobSDK.xcframework/ios-arm64/dSYMs/GDTMobSDK.framework.dSYM"
+  if [ -d "$source_dsym" ]; then
+    mkdir -p "$DWARF_DSYM_FOLDER_PATH"
+    rsync --delete -a "$source_dsym" "$DWARF_DSYM_FOLDER_PATH/"
+  fi
+fi
+SCRIPT
+      phase.show_env_vars_in_log = false
+    end
+    user_project.save
+  end
 end
