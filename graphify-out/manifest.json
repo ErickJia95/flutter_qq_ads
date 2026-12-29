@@ -1,0 +1,866 @@
+{
+  ".github/workflows/flutter.yml": {
+    "mtime": 1791638878.4859235,
+    "seen": 1796044515.816967,
+    "ast_hash": "14ab8383d0d0af1e0e7fb72c78d2db19",
+    "semantic_hash": ""
+  },
+  ".github/workflows/release.yml": {
+    "mtime": 1791638878.4860518,
+    "seen": 1796044515.8169699,
+    "ast_hash": "a1de3045ee41f348db65eb6b1841d07f",
+    "semantic_hash": ""
+  },
+  "android/build.gradle": {
+    "mtime": 1791639723.0414436,
+    "seen": 1796044515.816972,
+    "ast_hash": "f82facbb3a5382995dbeb835d718ebb4",
+    "semantic_hash": ""
+  },
+  "android/settings.gradle": {
+    "mtime": 1791638878.487452,
+    "seen": 1796044515.816972,
+    "ast_hash": "3913119560fd57b853e8822de98a469d",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/FlutterQqAdsPlugin.java": {
+    "mtime": 1791638878.488004,
+    "seen": 1796044515.816973,
+    "ast_hash": "82fe41f642e38f9b327a1f8e8403136f",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/PluginDelegate.java": {
+    "mtime": 1791638878.4881558,
+    "seen": 1796044515.8169742,
+    "ast_hash": "48577936fde44971cca59b627d360152",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/event/AdErrorEvent.java": {
+    "mtime": 1791638878.4883337,
+    "seen": 1796044515.8169742,
+    "ast_hash": "fe895c027537a1bc9f6e0705cf5f67f0",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/event/AdEvent.java": {
+    "mtime": 1791638878.4884474,
+    "seen": 1796044515.816975,
+    "ast_hash": "d9b2a0022339aa791c36e8dc1594f0d5",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/event/AdEventAction.java": {
+    "mtime": 1791638878.4885902,
+    "seen": 1796044515.8169758,
+    "ast_hash": "faa042afe3daadcdeced830b1ea1b7ca",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/event/AdEventHandler.java": {
+    "mtime": 1791638878.488711,
+    "seen": 1796044515.8169758,
+    "ast_hash": "cda16eb2548dc4ceb02ff9ee4bf83bed",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/event/AdRewardEvent.java": {
+    "mtime": 1791638878.4888308,
+    "seen": 1796044515.8169768,
+    "ast_hash": "c308b92a7bb6b4a638d3363cba918ce7",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/load/FeedAdLoad.java": {
+    "mtime": 1791638878.4891093,
+    "seen": 1796044515.816978,
+    "ast_hash": "d3e7f95dbb2e5edfa4eafc807d597a91",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/load/FeedAdManager.java": {
+    "mtime": 1791638878.4892316,
+    "seen": 1796044515.816978,
+    "ast_hash": "a354a1fb17ee4b19a074b7eebd71aa14",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/load/NativeAdLoad.java": {
+    "mtime": 1791638878.4893749,
+    "seen": 1796044515.816979,
+    "ast_hash": "a228db2144aba7f09e106ace362b9072",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/load/NativeAdManager.java": {
+    "mtime": 1791638878.4895093,
+    "seen": 1796044515.816979,
+    "ast_hash": "638bef54bb7aac1cb7f0bcfb9c09408f",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/AdBannerView.java": {
+    "mtime": 1791638878.4897127,
+    "seen": 1796044515.81698,
+    "ast_hash": "e3bba993c2c4b18f9b36db9b56715452",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/AdFeedView.java": {
+    "mtime": 1791638878.4898322,
+    "seen": 1796044515.816981,
+    "ast_hash": "ba65d9248a090bfe03dfeaea548cd32b",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/AdNativeView.java": {
+    "mtime": 1791638878.4900002,
+    "seen": 1796044515.816981,
+    "ast_hash": "90c80f08e9a29a8ca2be98cb85397c7d",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/AdSplashActivity.java": {
+    "mtime": 1791638878.4902394,
+    "seen": 1796044515.816982,
+    "ast_hash": "8cf4189b1f79d11563a97a3330d1f51a",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/BaseAdPage.java": {
+    "mtime": 1791638878.4903605,
+    "seen": 1796044515.816983,
+    "ast_hash": "ef62db6e4db1bb42d66465bcba9b9987",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/InterstitialPage.java": {
+    "mtime": 1791638878.4905205,
+    "seen": 1796044515.816983,
+    "ast_hash": "8861df66b850b3780f51ae3dcf436330",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/NativeViewFactory.java": {
+    "mtime": 1791638878.4906352,
+    "seen": 1796044515.8169842,
+    "ast_hash": "f3bffa45960ca73d02fbf141ace21733",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/page/RewardVideoPage.java": {
+    "mtime": 1791638878.490793,
+    "seen": 1796044515.8169851,
+    "ast_hash": "bb5d1082b39715a41e8be6ff88941ab0",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/zero/flutter_qq_ads/utils/UIUtils.java": {
+    "mtime": 1791638878.4909918,
+    "seen": 1796044515.8169851,
+    "ast_hash": "e871187d97144fe0ad4cfa56d314ddd1",
+    "semantic_hash": ""
+  },
+  "example/android/app/build.gradle": {
+    "mtime": 1791638878.4930837,
+    "seen": 1796044515.816986,
+    "ast_hash": "19e376a1c0c81469a56404cb673db14b",
+    "semantic_hash": ""
+  },
+  "example/android/app/src/main/java/com/zero/flutter_qq_ads_example/MainActivity.java": {
+    "mtime": 1791638878.493964,
+    "seen": 1796044515.816986,
+    "ast_hash": "a91f43384be37e44ce67eee39a92fe0b",
+    "semantic_hash": ""
+  },
+  "example/android/app/src/main/java/io/flutter/app/FlutterMultiDexApplication.java": {
+    "mtime": 1791638878.4943645,
+    "seen": 1796044515.8169868,
+    "ast_hash": "548aa98c75d5c2236fa012453a0295f2",
+    "semantic_hash": ""
+  },
+  "example/android/build.gradle": {
+    "mtime": 1791638878.4957376,
+    "seen": 1796044515.816988,
+    "ast_hash": "8fea88f0221dc81c23b0e4c55c169ccc",
+    "semantic_hash": ""
+  },
+  "example/android/settings.gradle": {
+    "mtime": 1791638878.4962435,
+    "seen": 1796044515.816988,
+    "ast_hash": "942f3ec0d81a8de248454a28db6cdf74",
+    "semantic_hash": ""
+  },
+  "example/ios/Flutter/ephemeral/flutter_lldb_helper.py": {
+    "mtime": 1791638878.4996862,
+    "seen": 1796044515.816989,
+    "ast_hash": "98fc75412162af387e2e3461e4e58094",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/AppDelegate.h": {
+    "mtime": 1792321229.410814,
+    "seen": 1796044515.816989,
+    "ast_hash": "ead7d82317a6fb9a0a47dbb163a44d14",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/AppDelegate.m": {
+    "mtime": 1792321229.4114006,
+    "seen": 1796044515.81699,
+    "ast_hash": "ed85fb470dc0f0be77ace177f1cb7a6e",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+    "mtime": 1791638878.5014875,
+    "seen": 1796044515.81699,
+    "ast_hash": "7db8cd7c774f8c81bfa1c0eff5d5ee64",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/Contents.json": {
+    "mtime": 1791638878.5035024,
+    "seen": 1796044515.816991,
+    "ast_hash": "9deb2ada1cc834bbebf8bbad9c8978a1",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json": {
+    "mtime": 1791638878.5036275,
+    "seen": 1796044515.816992,
+    "ast_hash": "7a9fdbcee81c8d75d67c483a62a24b2e",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage2.imageset/Contents.json": {
+    "mtime": 1791638878.504313,
+    "seen": 1796044515.816992,
+    "ast_hash": "f8d67dc538e6515d2b0a89e77c2b2c24",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/main.m": {
+    "mtime": 1791638878.5052001,
+    "seen": 1796044515.816993,
+    "ast_hash": "252bfd22e612043786fa9277888266ed",
+    "semantic_hash": ""
+  },
+  "example/lib/ads_config.dart": {
+    "mtime": 1791638878.505335,
+    "seen": 1796044515.816993,
+    "ast_hash": "4b033506044adabdcde945c4d7d18f5b",
+    "semantic_hash": ""
+  },
+  "example/lib/feed_page.dart": {
+    "mtime": 1791638878.5054529,
+    "seen": 1796044515.816994,
+    "ast_hash": "9da98d8ce378a3b2904770eb6442c65a",
+    "semantic_hash": ""
+  },
+  "example/lib/home_page.dart": {
+    "mtime": 1791638878.505565,
+    "seen": 1796044515.8169951,
+    "ast_hash": "f032d78befbd2a1b8ce7a10dbf20cdc4",
+    "semantic_hash": ""
+  },
+  "example/lib/main.dart": {
+    "mtime": 1791638878.5056412,
+    "seen": 1796044515.8169951,
+    "ast_hash": "f7ab3d47cb86362d13c4aa52a9753839",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/banner_page.dart": {
+    "mtime": 1791638878.505759,
+    "seen": 1796044515.816996,
+    "ast_hash": "5fb5f9ff42e9d0c48abdc61b5f7639a6",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/feed_page.dart": {
+    "mtime": 1791638878.5058687,
+    "seen": 1796044515.816996,
+    "ast_hash": "07630cbbe328e1cc9a5251b9b535cc04",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/home_page.dart": {
+    "mtime": 1791638878.5059717,
+    "seen": 1796044515.816997,
+    "ast_hash": "d82bd2c27fa48df31332ed9728ada4d3",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/interstitial_page.dart": {
+    "mtime": 1791638878.506063,
+    "seen": 1796044515.816998,
+    "ast_hash": "b9cf8b264f2de347b9ca8c58976f7ee2",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/native_page.dart": {
+    "mtime": 1791638878.5061398,
+    "seen": 1796044515.816998,
+    "ast_hash": "7722acc3c48de59af6ae44c57f78820d",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/pro_page.dart": {
+    "mtime": 1791638878.5062344,
+    "seen": 1796044515.816999,
+    "ast_hash": "e24bcd7e5894aa6a48487fb4aba675bb",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/reward_video_page.dart": {
+    "mtime": 1791638878.506308,
+    "seen": 1796044515.817,
+    "ast_hash": "6677d6d212204b0f811c4b47e59b5f8c",
+    "semantic_hash": ""
+  },
+  "example/lib/pages/splash_page.dart": {
+    "mtime": 1791638878.506379,
+    "seen": 1796044515.817,
+    "ast_hash": "9812680ddc1c09dad392a25b5c7568b6",
+    "semantic_hash": ""
+  },
+  "example/lib/router/router.dart": {
+    "mtime": 1791638878.5065093,
+    "seen": 1796044515.8170009,
+    "ast_hash": "d1304c6d0e72139a888d82eb318729f5",
+    "semantic_hash": ""
+  },
+  "example/lib/theme/style.dart": {
+    "mtime": 1791638878.5066204,
+    "seen": 1796044515.8170009,
+    "ast_hash": "55a798f3057e704e581db26c888e17e4",
+    "semantic_hash": ""
+  },
+  "example/lib/widgets/widgets.dart": {
+    "mtime": 1791638878.5067348,
+    "seen": 1796044515.817002,
+    "ast_hash": "ab8806226fb9e0af93c056e2d7966596",
+    "semantic_hash": ""
+  },
+  "example/pubspec.yaml": {
+    "mtime": 1791638878.5069299,
+    "seen": 1796044515.817002,
+    "ast_hash": "3f19ad1a9da75619afe03ad7d8f2cbd8",
+    "semantic_hash": ""
+  },
+  "example/test/widget_test.dart": {
+    "mtime": 1791638878.507049,
+    "seen": 1796044515.817003,
+    "ast_hash": "345b913ff907fd66c64327d05381d673",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdErrorEvent.h": {
+    "mtime": 1791638878.5076022,
+    "seen": 1796044515.817004,
+    "ast_hash": "99e80cc22a0769b24346a440c61f50f4",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdErrorEvent.m": {
+    "mtime": 1791638878.5076993,
+    "seen": 1796044515.817004,
+    "ast_hash": "3244f4e04f1459caaf43ff2ac33a9219",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdEvent.h": {
+    "mtime": 1791638878.5077903,
+    "seen": 1796044515.8170052,
+    "ast_hash": "edc0667140eab9d6fe252cea132a3c22",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdEvent.m": {
+    "mtime": 1791638878.5078704,
+    "seen": 1796044515.8170052,
+    "ast_hash": "6db5a26f68e91d1360661008edd25e2a",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdEventAction.h": {
+    "mtime": 1791638878.5079515,
+    "seen": 1796044515.817006,
+    "ast_hash": "df0e403cb7d304d52be81131024de8ce",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdEventAction.m": {
+    "mtime": 1791638878.5080209,
+    "seen": 1796044515.817006,
+    "ast_hash": "eca9ecd3401b8515c67ae3846f0fe3c1",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdRewardEvent.h": {
+    "mtime": 1791638878.508097,
+    "seen": 1796044515.817007,
+    "ast_hash": "709f5caf54968a7b6c0e952f51bd2b21",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Event/FAQAdRewardEvent.m": {
+    "mtime": 1791638878.5081851,
+    "seen": 1796044515.817008,
+    "ast_hash": "d433bbe6e963c8b50c2de600cedf250d",
+    "semantic_hash": ""
+  },
+  "ios/Classes/FlutterQqAdsPlugin.h": {
+    "mtime": 1791638878.5082679,
+    "seen": 1796044515.817008,
+    "ast_hash": "b1131d06b0cc80500989c91de4027766",
+    "semantic_hash": ""
+  },
+  "ios/Classes/FlutterQqAdsPlugin.m": {
+    "mtime": 1791638878.508394,
+    "seen": 1796044515.817009,
+    "ast_hash": "3da499eff065743b9d070e6cd0b1bceb",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQFeedAdLoad.h": {
+    "mtime": 1791638878.5085373,
+    "seen": 1796044515.817009,
+    "ast_hash": "67e8892956067f2c977cc844dd730419",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQFeedAdLoad.m": {
+    "mtime": 1791638878.5086596,
+    "seen": 1796044515.81701,
+    "ast_hash": "4d64aa034661877a9d1c5690a0a6170d",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQFeedAdManager.h": {
+    "mtime": 1791638878.5087445,
+    "seen": 1796044515.8170109,
+    "ast_hash": "fe230cbe85b4a0575fb24ae0cb8a009f",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQFeedAdManager.m": {
+    "mtime": 1791638878.5088289,
+    "seen": 1796044515.8170109,
+    "ast_hash": "21447d39054f62e8fb25bcf5248ab897",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQNativeAdLoad.h": {
+    "mtime": 1791638878.5089111,
+    "seen": 1796044515.817012,
+    "ast_hash": "91206ce3d14a32a6dfc461e7e4275c46",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQNativeAdLoad.m": {
+    "mtime": 1791638878.509001,
+    "seen": 1796044515.817012,
+    "ast_hash": "5629da826c365d05c5af70ce9581e67f",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQNativeAdManager.h": {
+    "mtime": 1791638878.5090857,
+    "seen": 1796044515.817013,
+    "ast_hash": "534781cc5ed367ab6f0ed346d6183727",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Load/FAQNativeAdManager.m": {
+    "mtime": 1791638878.5091708,
+    "seen": 1796044515.817013,
+    "ast_hash": "a9fb5961d93417c1f72d034883a6e48c",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdBannerView.h": {
+    "mtime": 1791638878.5093172,
+    "seen": 1796044515.817014,
+    "ast_hash": "b4ca0811a04699f433291165f7e05431",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdBannerView.m": {
+    "mtime": 1791638878.509431,
+    "seen": 1796044515.817014,
+    "ast_hash": "01d482c59add3882a059844d98ada92b",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdFeedView.h": {
+    "mtime": 1791638878.509525,
+    "seen": 1796044515.817015,
+    "ast_hash": "f07ee2970c97c9a4062066936502dfc9",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdFeedView.m": {
+    "mtime": 1791638878.5096197,
+    "seen": 1796044515.8170161,
+    "ast_hash": "5cd8492d3503ad20c624ef27d913df54",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdNativeView.h": {
+    "mtime": 1791638878.509704,
+    "seen": 1796044515.8170161,
+    "ast_hash": "7b52674c8f913b643de6ac1689ad7c0f",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQAdNativeView.m": {
+    "mtime": 1791638878.5098255,
+    "seen": 1796044515.817017,
+    "ast_hash": "5216c4adf4778fd96a306d1cde0ae4d2",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQBaseAdPage.h": {
+    "mtime": 1791638878.5099373,
+    "seen": 1796044515.817017,
+    "ast_hash": "a83c3048ab1fe20aded4af65d843b18e",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQBaseAdPage.m": {
+    "mtime": 1791638878.5100214,
+    "seen": 1796044515.817018,
+    "ast_hash": "bd1c675b127e71314aa4489443295680",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQInterstitialPage.h": {
+    "mtime": 1791638878.510108,
+    "seen": 1796044515.817019,
+    "ast_hash": "64156edf7b8e948f58582ee89f121406",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQInterstitialPage.m": {
+    "mtime": 1791638878.510221,
+    "seen": 1796044515.817019,
+    "ast_hash": "856b1187ab27ee5803dc3e910963a152",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQNativeViewFactory.h": {
+    "mtime": 1791638878.5103087,
+    "seen": 1796044515.81702,
+    "ast_hash": "1c0232bf55c984734d6b25f6a2c2db96",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQNativeViewFactory.m": {
+    "mtime": 1791638878.5103877,
+    "seen": 1796044515.817021,
+    "ast_hash": "a86657556e5a93d72517a43637ab33cc",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQRewardVideoPage.h": {
+    "mtime": 1791638878.5104654,
+    "seen": 1796044515.817021,
+    "ast_hash": "47ed9910246ebce5c0e7117070783132",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQRewardVideoPage.m": {
+    "mtime": 1791638878.5105526,
+    "seen": 1796044515.8170218,
+    "ast_hash": "7f87d9e04321ab6c4f6c2106da8d3bec",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQSplashPage.h": {
+    "mtime": 1791638878.5106387,
+    "seen": 1796044515.817023,
+    "ast_hash": "eb31ce92856f502967d77b0690c522d3",
+    "semantic_hash": ""
+  },
+  "ios/Classes/Page/FAQSplashPage.m": {
+    "mtime": 1791638878.5107312,
+    "seen": 1796044515.817024,
+    "ast_hash": "8705e63012d0003c747c38a7e3aba534",
+    "semantic_hash": ""
+  },
+  "lib/event/ad_error_event.dart": {
+    "mtime": 1791638878.5110073,
+    "seen": 1796044515.817024,
+    "ast_hash": "05ddbfee57f125f26e80c4ef58fe345e",
+    "semantic_hash": ""
+  },
+  "lib/event/ad_event.dart": {
+    "mtime": 1791638878.511079,
+    "seen": 1796044515.817025,
+    "ast_hash": "02406959db0be13fdd113cb9d566c461",
+    "semantic_hash": ""
+  },
+  "lib/event/ad_event_action.dart": {
+    "mtime": 1791638878.5111513,
+    "seen": 1796044515.817025,
+    "ast_hash": "196e556767c16a500b6239537274075f",
+    "semantic_hash": ""
+  },
+  "lib/event/ad_event_handler.dart": {
+    "mtime": 1791638878.511223,
+    "seen": 1796044515.8170261,
+    "ast_hash": "ecb7a4aa0ab0eb9f17354eeffcd42884",
+    "semantic_hash": ""
+  },
+  "lib/event/ad_reward_event.dart": {
+    "mtime": 1791638878.5113037,
+    "seen": 1796044515.817027,
+    "ast_hash": "7673d1f0e0b2173f838aef51ce3e2200",
+    "semantic_hash": ""
+  },
+  "lib/flutter_qq_ads.dart": {
+    "mtime": 1791638878.5114098,
+    "seen": 1796044515.817027,
+    "ast_hash": "5233afa96ddef6dc62e0da69228949c7",
+    "semantic_hash": ""
+  },
+  "lib/flutter_qq_ads_method_channel.dart": {
+    "mtime": 1791638878.511802,
+    "seen": 1796044515.817028,
+    "ast_hash": "1256d64b7f033e49df10e3ac25b3a56b",
+    "semantic_hash": ""
+  },
+  "lib/flutter_qq_ads_platform_interface.dart": {
+    "mtime": 1791638878.5118892,
+    "seen": 1796044515.817028,
+    "ast_hash": "b854ea0f933125aae6b8e9c88cc90f19",
+    "semantic_hash": ""
+  },
+  "lib/model/native_ad_data.dart": {
+    "mtime": 1791638878.5120325,
+    "seen": 1796044515.8170292,
+    "ast_hash": "22546fd858e904e41529a714dff740c4",
+    "semantic_hash": ""
+  },
+  "lib/model/native_ad_style.dart": {
+    "mtime": 1791638878.5121148,
+    "seen": 1796044515.8170292,
+    "ast_hash": "48bbb7792791f66b8d01fecbe00c3ff3",
+    "semantic_hash": ""
+  },
+  "lib/view/ad_banner_widget.dart": {
+    "mtime": 1791638878.5124197,
+    "seen": 1796044515.81703,
+    "ast_hash": "d65c2d5ddaf7be82f22373114b1fc467",
+    "semantic_hash": ""
+  },
+  "lib/view/ad_feed_widget.dart": {
+    "mtime": 1791638878.5125167,
+    "seen": 1796044515.817031,
+    "ast_hash": "83e9d7f023d1ec37235cca5b5f3eda80",
+    "semantic_hash": ""
+  },
+  "lib/view/ad_native_widget.dart": {
+    "mtime": 1791638878.5126064,
+    "seen": 1796044515.817031,
+    "ast_hash": "3f468c92484acb32088623d82c03d2c6",
+    "semantic_hash": ""
+  },
+  "pubspec.yaml": {
+    "mtime": 1791638878.512811,
+    "seen": 1796044515.8170319,
+    "ast_hash": "9c4e966e8579f3575c4f9cce7a9c0ec6",
+    "semantic_hash": ""
+  },
+  "test/ads_config.dart": {
+    "mtime": 1791638878.512942,
+    "seen": 1796044515.817033,
+    "ast_hash": "9a6eae41e16f41b89a04b4732e6713b7",
+    "semantic_hash": ""
+  },
+  "test/flutter_qq_ads_test.dart": {
+    "mtime": 1791638878.5130517,
+    "seen": 1796044515.817033,
+    "ast_hash": "c6bbb74b584630eb7faff6461adc22b2",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1791639723.0421534,
+    "seen": 1796044515.817034,
+    "ast_hash": "13d59e014991db88a76b08ccc104eaaa",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1792322306.1682513,
+    "seen": 1796044515.817034,
+    "ast_hash": "66886f52f14d58b4a5a4c12c86c130c8",
+    "semantic_hash": ""
+  },
+  "agents.md": {
+    "mtime": 1791676215.3714573,
+    "seen": 1796044515.817035,
+    "ast_hash": "17affcd6e11176705f6cbdcee2a7ef59",
+    "semantic_hash": ""
+  },
+  "doc/SETTING_LOGO.md": {
+    "mtime": 1791638878.4919035,
+    "seen": 1796044515.817036,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-04-16-native-ad.md": {
+    "mtime": 1791638878.4922874,
+    "seen": 1796044515.817036,
+    "ast_hash": "82825ee8577fd6f19043076df3117d9d",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-04-16-native-ad-design.md": {
+    "mtime": 1791638878.4925077,
+    "seen": 1796044515.817037,
+    "ast_hash": "aa0d3094d262226743034622ee6f70b3",
+    "semantic_hash": ""
+  },
+  "example/README.md": {
+    "mtime": 1791638878.4927578,
+    "seen": 1796044515.817037,
+    "ast_hash": "47832e163abca662c7c6d2d53bd46b57",
+    "semantic_hash": ""
+  },
+  "use.md": {
+    "mtime": 1791638878.5131645,
+    "seen": 1796044515.817038,
+    "ast_hash": "708e406b8ae4ae8c7b6278893ccf78cb",
+    "semantic_hash": ""
+  },
+  "android/src/main/res/mipmap-xxhdpi/flutterads_logo.png": {
+    "mtime": 1791638878.491425,
+    "seen": 1796044515.817039,
+    "ast_hash": "3ebda1e15677f4de32c2cfe21b77ec6e",
+    "semantic_hash": ""
+  },
+  "example/android/app/src/main/res/mipmap-xxhdpi/flutterads_logo.png": {
+    "mtime": 1791638878.494894,
+    "seen": 1796044515.817039,
+    "ast_hash": "b93c6558454798289ee3b84d8712db29",
+    "semantic_hash": ""
+  },
+  "example/android/app/src/main/res/mipmap-xxhdpi/flutterads_logo2.png": {
+    "mtime": 1791638878.4951546,
+    "seen": 1796044515.81704,
+    "ast_hash": "6e4b854b3e91e59c8035809befeb84d4",
+    "semantic_hash": ""
+  },
+  "example/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
+    "mtime": 1791638878.4953554,
+    "seen": 1796044515.81704,
+    "ast_hash": "d0115e4b7825dd2d1e2d7c1421acd238",
+    "semantic_hash": ""
+  },
+  "example/images/gromore_1.png": {
+    "mtime": 1791638878.4971576,
+    "seen": 1796044515.817041,
+    "ast_hash": "39688042a108a3c122f27e57b210c658",
+    "semantic_hash": ""
+  },
+  "example/images/gromore_2.png": {
+    "mtime": 1791638878.4978685,
+    "seen": 1796044515.817041,
+    "ast_hash": "c58e15cf3fef4e7eb3d99fa69756ee9b",
+    "semantic_hash": ""
+  },
+  "example/images/gromore_pro.png": {
+    "mtime": 1791638878.4988008,
+    "seen": 1796044515.8170419,
+    "ast_hash": "484806787926e126dc9d1c5cf3241cf7",
+    "semantic_hash": ""
+  },
+  "example/images/pro.png": {
+    "mtime": 1791638878.499006,
+    "seen": 1796044515.8170428,
+    "ast_hash": "69ebe3e9f11b5ab3538567e991ab1ac9",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png": {
+    "mtime": 1791638878.501859,
+    "seen": 1796044515.8170428,
+    "ast_hash": "93ba84c3b44d057c11cc51b38ecab794",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-20-ipad.png": {
+    "mtime": 1791638878.5019822,
+    "seen": 1796044515.817044,
+    "ast_hash": "10b777dd26dca75d0d478b889b7fd09c",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-20@2x-ipad.png": {
+    "mtime": 1791638878.502061,
+    "seen": 1796044515.817044,
+    "ast_hash": "e2a37535beb4dfe5b4b35b6cd0bf8c76",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-20@2x.png": {
+    "mtime": 1791638878.5021384,
+    "seen": 1796044515.817045,
+    "ast_hash": "e2a37535beb4dfe5b4b35b6cd0bf8c76",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-20@3x.png": {
+    "mtime": 1791638878.5022237,
+    "seen": 1796044515.817045,
+    "ast_hash": "d8659ade5525556a3c0fe396db95046e",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-29-ipad.png": {
+    "mtime": 1791638878.5022993,
+    "seen": 1796044515.817046,
+    "ast_hash": "6d02dd49cb3cb2e56aa07e12320c49b1",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-29.png": {
+    "mtime": 1791638878.5023742,
+    "seen": 1796044515.817046,
+    "ast_hash": "6d02dd49cb3cb2e56aa07e12320c49b1",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-29@2x-ipad.png": {
+    "mtime": 1791638878.5024655,
+    "seen": 1796044515.817047,
+    "ast_hash": "d079080cd1fefb67a2579b0b268e1297",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-29@2x.png": {
+    "mtime": 1791638878.502544,
+    "seen": 1796044515.817048,
+    "ast_hash": "d079080cd1fefb67a2579b0b268e1297",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-29@3x.png": {
+    "mtime": 1791638878.5026214,
+    "seen": 1796044515.817048,
+    "ast_hash": "9e3de4fb331be12ccf1da0c36d759a18",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-40.png": {
+    "mtime": 1791638878.5026963,
+    "seen": 1796044515.817049,
+    "ast_hash": "e2a37535beb4dfe5b4b35b6cd0bf8c76",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-40@2x.png": {
+    "mtime": 1791638878.502774,
+    "seen": 1796044515.8170502,
+    "ast_hash": "7690c69bf9542ab5cab20253943c953a",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-40@3x.png": {
+    "mtime": 1791638878.5028615,
+    "seen": 1796044515.8170502,
+    "ast_hash": "2bfb3d5f49d9e748f794ae455a695503",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-60@2x.png": {
+    "mtime": 1791638878.5029643,
+    "seen": 1796044515.817051,
+    "ast_hash": "2bfb3d5f49d9e748f794ae455a695503",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-60@3x.png": {
+    "mtime": 1791638878.5030951,
+    "seen": 1796044515.817051,
+    "ast_hash": "9daf72e7491ea763c1300acc68b99d5d",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-76.png": {
+    "mtime": 1791638878.5031793,
+    "seen": 1796044515.817052,
+    "ast_hash": "eecd766430d6f268237b4356b0ec1210",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-76@2x.png": {
+    "mtime": 1791638878.5032995,
+    "seen": 1796044515.817052,
+    "ast_hash": "d3557504bf561f78d27348154dd84fba",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-83.5@2x.png": {
+    "mtime": 1791638878.503427,
+    "seen": 1796044515.8170528,
+    "ast_hash": "e0ff698a5501fcf6f43c29e4d9a96560",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@1x.png": {
+    "mtime": 1791638878.5037549,
+    "seen": 1796044515.8170528,
+    "ast_hash": "7e72ab7a2939f8f98d4fdfddd24d756a",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png": {
+    "mtime": 1791638878.5039062,
+    "seen": 1796044515.817054,
+    "ast_hash": "b93c6558454798289ee3b84d8712db29",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png": {
+    "mtime": 1791638878.5041509,
+    "seen": 1796044515.817055,
+    "ast_hash": "ab02842ce01089f916e80c463307b800",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage2.imageset/LaunchImage2@1x.png": {
+    "mtime": 1791638878.5044463,
+    "seen": 1796044515.817055,
+    "ast_hash": "4810b39bb723def482c1d75259390b97",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage2.imageset/LaunchImage2@2x.png": {
+    "mtime": 1791638878.5045977,
+    "seen": 1796044515.817056,
+    "ast_hash": "6e4b854b3e91e59c8035809befeb84d4",
+    "semantic_hash": ""
+  },
+  "example/ios/Runner/Assets.xcassets/LaunchImage2.imageset/LaunchImage2@3x.png": {
+    "mtime": 1791638878.5047991,
+    "seen": 1796044515.817056,
+    "ast_hash": "a98d983436d24555cfac57c9bc2be115",
+    "semantic_hash": ""
+  }
+}
