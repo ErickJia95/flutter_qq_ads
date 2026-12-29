@@ -1,5 +1,18 @@
 # `flutter_qq_ads` 代理协作指南
 
+## 改代码前必须先读知识图谱（强制）
+
+<!-- graphify-knowledge-graph-constraint -->
+
+本项目已用 [graphify](https://github.com/Graphify-Labs/graphify) 构建知识图谱，产物位于 `./graphify-out/`：`graph.json`（完整图谱）、`graph.html`（交互可视化）、`GRAPH_REPORT.md`（社区划分与关键节点审计报告）。
+
+**任何代码修改之前，必须先读图谱，禁止直接凭猜测、或盲目 grep 后就动手改动：**
+
+1. 先读 `./graphify-out/GRAPH_REPORT.md`，掌握模块边界、社区划分与超级节点。
+2. 需要确认调用关系、依赖或改动影响范围时，用 `graphify explain "<节点名>"`、`graphify path "<A>" "<B>"`、`graphify query "<关键词>"` 查询 `./graphify-out/graph.json`，不要只靠全仓库 grep 推断结构。
+3. 若图谱构建后代码已变更、或图谱与实际代码不一致，先在图谱目录（`.`）执行 `graphify update .` 重建，再动手修改。
+4. 代码修改完成后，在图谱目录（`.`）执行 `graphify update .` 同步图谱，保证后续会话读到的是最新结构。
+
 本文档适用于本仓库的 AI 代理、自动化工具和协作者。开始任务前先阅读本文件；如果某个子目录存在更具体的 `AGENTS.md`，以更具体的规则为准。
 
 ## 0. 项目级强制规则
